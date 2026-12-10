@@ -1,0 +1,10 @@
+{
+  "name": "roadrunner/jwt-integration-tests",
+  "description": "HTTP integration tests for the RoadRunner JWT middleware plugin.",
+  "license": "MIT",
+  "require": {
+    "nyholm/psr7": "^1.8",
+    "spiral/roadrunner-http": "^4.1",
+    "spiral/roadrunner-worker": "^3.0"
+  }
+}
