@@ -11,7 +11,7 @@ require (
 	github.com/prometheus/client_model v0.6.3
 	github.com/roadrunner-server/context v1.4.0
 	github.com/roadrunner-server/errors v1.6.0
-	github.com/roadrunner-server/http/v6 v6.2.1
+	github.com/roadrunner-server/http/v6 v6.2.2
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.73.0
 	go.opentelemetry.io/contrib/propagators/jaeger v1.48.0
