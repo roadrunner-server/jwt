@@ -37,8 +37,8 @@ github.com/roadrunner-server/context v1.4.0 h1:ArrbMSoYexbmNGvgr5haamuIXwtALugqD
 github.com/roadrunner-server/context v1.4.0/go.mod h1:ilPSTVBIuV4cRxBFd84x2UKQcZwctxs3IKi8PAnjhRY=
 github.com/roadrunner-server/errors v1.6.0 h1:0GJfuvv/gYnUckPyNHwDMsu+mGJKnI2yGav6tsSJABQ=
 github.com/roadrunner-server/errors v1.6.0/go.mod h1:1CrgdvGsD/Av1URt0xu1lbJ2J/CAngU+X0+JoK1O7l8=
-github.com/roadrunner-server/http/v6 v6.2.1 h1:CO2xpIf751QS/BVTo1XechTsmkzcz6x9+zpWuqmUGwI=
-github.com/roadrunner-server/http/v6 v6.2.1/go.mod h1:xUtA0JPBjATkHgR4c8NSWCSPOGxfLCee7VknGk5XVVM=
+github.com/roadrunner-server/http/v6 v6.2.2 h1:hC7G/Aw6fiC0TSBD62yPgJ0a7OjkevPFw578HPybqsg=
+github.com/roadrunner-server/http/v6 v6.2.2/go.mod h1:vA/OaVo5ChaLZyhRzMGcVrfhb+CtZNlfAb61vB81tPA=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.opentelemetry.io/auto/sdk v1.2.2 h1:ErNn7NW2t1F9CFBLb9iyPMyLRbcEd07l5m/StCe9AEE=

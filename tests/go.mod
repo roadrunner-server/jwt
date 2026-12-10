@@ -10,7 +10,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/roadrunner-server/config/v6 v6.0.1
 	github.com/roadrunner-server/endure/v2 v2.7.2
-	github.com/roadrunner-server/http/v6 v6.2.1
+	github.com/roadrunner-server/http/v6 v6.2.2
 	github.com/roadrunner-server/jwt/v6 v6.0.0-00010101000000-000000000000
 	github.com/roadrunner-server/logger/v6 v6.0.1
 	github.com/roadrunner-server/rate-limiter/v6 v6.0.0
