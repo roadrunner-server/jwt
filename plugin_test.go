@@ -15,6 +15,7 @@ import (
 	"encoding/json/v2"
 	"encoding/pem"
 	"log/slog"
+	"maps"
 	"math/big"
 	"net/http"
 	"net/http/httptest"
@@ -711,16 +712,16 @@ func TestRouteScopingModeHeadersAndMetrics(t *testing.T) {
 	const secret = "scoping-secret"
 	exp := time.Now().Add(time.Minute).Unix()
 	valid := signToken(t, jwt.SigningMethodHS256, []byte(secret), nil, jwt.MapClaims{
-		"sub":                         "user-42",
-		"exp":                         exp,
-		"big_id":                      int64(9007199254740993),
-		"verified":                    true,
-		"roles":                       []string{"admin", "editor"},
-		"nested":                      map[string]any{"team": "core"},
-		"https://example.com/custom":  "custom-val",
-		"bad_crlf":                    "ok\r\nEvil: injected",
-		"empty_nil":                   nil,
-		"realm_access":                map[string]any{"primary": "owner"},
+		"sub":                        "user-42",
+		"exp":                        exp,
+		"big_id":                     int64(9007199254740993),
+		"verified":                   true,
+		"roles":                      []string{"admin", "editor"},
+		"nested":                     map[string]any{"team": "core"},
+		"https://example.com/custom": "custom-val",
+		"bad_crlf":                   "ok\r\nEvil: injected",
+		"empty_nil":                  nil,
+		"realm_access":               map[string]any{"primary": "owner"},
 	})
 
 	var warnBuf bytes.Buffer
@@ -1133,9 +1134,7 @@ func createJWKSMarshalJSON(t *testing.T, entries []jwkEntry) []byte {
 func signToken(t *testing.T, method jwt.SigningMethod, key any, headers map[string]any, claims jwt.MapClaims) string {
 	t.Helper()
 	tok := jwt.NewWithClaims(method, claims)
-	for k, v := range headers {
-		tok.Header[k] = v
-	}
+	maps.Copy(tok.Header, headers)
 	signed, err := tok.SignedString(key)
 	require.NoError(t, err)
 	return signed
