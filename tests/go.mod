@@ -1,11 +1,11 @@
 module tests
 
-go 1.27
+go 1.27.0
 
 replace github.com/roadrunner-server/jwt/v6 => ../
 
 require (
-	github.com/MicahParks/jwkset v0.12.0
+	github.com/MicahParks/jwkset v0.13.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/roadrunner-server/config/v6 v6.0.1
