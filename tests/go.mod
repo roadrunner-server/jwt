@@ -10,13 +10,13 @@ require (
 	github.com/MicahParks/jwkset v0.13.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/roadrunner-server/config/v6 v6.0.1
+	github.com/roadrunner-server/config/v6 v6.0.2
 	github.com/roadrunner-server/endure/v2 v2.7.2
-	github.com/roadrunner-server/http/v6 v6.2.2
+	github.com/roadrunner-server/http/v6 v6.2.3
 	github.com/roadrunner-server/jwt/v6 v6.0.1
 	github.com/roadrunner-server/logger/v6 v6.0.1
-	github.com/roadrunner-server/rate-limiter/v6 v6.0.0
-	github.com/roadrunner-server/server/v6 v6.2.0
+	github.com/roadrunner-server/rate-limiter/v6 v6.0.1
+	github.com/roadrunner-server/server/v6 v6.2.1
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -48,11 +48,11 @@ require (
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/pires/go-proxyproto v0.16.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.74.0 // indirect
+	github.com/prometheus/common v0.75.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/quic-go/quic-go v0.67.0 // indirect
-	github.com/roadrunner-server/api-go/v6 v6.1.0 // indirect
+	github.com/roadrunner-server/api-go/v6 v6.1.1 // indirect
 	github.com/roadrunner-server/api-plugins/v6 v6.0.0 // indirect
 	github.com/roadrunner-server/context v1.4.0 // indirect
 	github.com/roadrunner-server/errors v1.6.0 // indirect
